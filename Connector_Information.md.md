@@ -1,6 +1,8 @@
-# AT Information
+# Connector Information
 
-## Power supply connectors
+## AT Power Supply
+
+### Power Supply Connectors
 
 * Motherboard side: Molex 8619 series (x2): Molex [15-48-0106](https://www.mouser.com/ProductDetail/538-15-48-0106) or Molex [36642-0001](https://www.mouser.com/ProductDetail/538-36642-0001)
 * Power supply side: Molex series 90331 housing (x2): Molex [90331-1003](https://www.mouser.com/ProductDetail/538-90331-1003); Molex 2478 series terminals (x12): Molex [08-50-0106](https://www.mouser.com/ProductDetail/538-08-50-0106)
@@ -22,8 +24,9 @@ Red	|P9.4	|+5 V
 Red	|P9.5	|+5 V
 Red	|P9.6	|+5 V
 
-## Floppy Drive
+## 3.5" Floppy Drive
 
-### Power Connector
+### Power Supply Connector
 
 * Cable side / power supply side: Housing - AMP / TE [171822-4](https://www.mouser.com/ProductDetail/571-1718224), contacts - AMP / TE [170262](https://www.mouser.com/ProductDetail/571-170262-2-LP)
+* Wire gauge: 20AWG
