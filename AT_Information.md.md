@@ -21,3 +21,9 @@ White	|P9.3	|−5 V
 Red	|P9.4	|+5 V
 Red	|P9.5	|+5 V
 Red	|P9.6	|+5 V
+
+## Floppy Drive
+
+### Power Connector
+
+* Cable side / power supply side: Housing - AMP / TE [171822-4](https://www.mouser.com/ProductDetail/571-1718224), contacts - AMP / TE [170262](https://www.mouser.com/ProductDetail/571-170262-2-LP)
