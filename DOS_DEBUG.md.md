@@ -2,7 +2,10 @@ DOS DEBUG
 
 ## Saving Code to COM File
 
-### Specify the length of the file in CX register
+### Specify the length of the file in BX:CX registers
+    -r AB
+    BX 0000
+    : 0000
     -r CX
     CX 0000
     : 001D
