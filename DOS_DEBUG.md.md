@@ -3,7 +3,7 @@ DOS DEBUG
 ## Saving Code to COM File
 
 ### Specify the length of the file in BX:CX registers
-    -r AB
+    -r BX
     BX 0000
     : 0000
     -r CX
