@@ -2,18 +2,26 @@
 
 ## Introduction
 
-MSX computers are based on Zilog Z80 CPU that has only 64 KiB address space. Several mechanisms are implemented in MSX computers to expand the available memory space and allow flexibility for addressing that memory.
+MSX computers are based on Zilog Z80 CPU that has 64 KiB address space. MSX standard uses several mechanisms to extend available memory, for example using cartridges, and to increase the available memory space beyond 64 KiB
 
-## Slots
+## Pages
 
-Slots is an internal mechanism implemented on the main board of all MSX computers. Note that slots here are not the same as cartridge slots (more on that below)
-In MSX, Z80 CPU 64 KiB address space is divided into four 16 KiB pages:
+MSX computers divide Z80 CPU 64 KiB address space into four 16 KiB pages:
 * Page 0: 0000h - 3FFFh (first 16 KiB) - Note that the hardware interrupt (RST 38h) handler resides in this space.
 * Page 1: 4000h - 7FFFh (second 16 KiB)
 * Page 2: 8000h - 0BFFFh (third 16 KiB)
 * Page 3: 0C000h - 0FFFFh (last 16 KiB) - Note that the MSX BIOS system variables reside in this space
 
-The slot mechanism maps each one of the pages above to the corresponding page in one of the slots. For example, when slot 2 is selected for page 1, and CPU accesses memory in that page, that is addresses 4000h-7FFFh, it will access the addresses 4000h-7FFFh in slot 2.
+## Slots
+
+Slots is an internal mechanism implemented on the main board of all MSX computers. Each slot has a 64 KiB address space, divided into four 16 KiB pages. Note that 
+The slot mechanism selects a page from a slot, and maps it to the corresponding page of the Z80 CPU. For example, it can select page 1 of slot 0 into page 
+
+ Note that slots here are not the same as cartridge slots (more on that below)
+
+Each slot has a 64 KiB address space
+
+The slot mechanism maps each one of the [pages](#pages) to the corresponding page in one of the slots. For example, when slot 2 is selected for page 1, and CPU accesses memory in that page, that is addresses 4000h-7FFFh, it will access the addresses 4000h-7FFFh in slot 2.
 
 MSX has 4 primary slots: 0 to 3. Each primary slot can be expanded to have 4 sub slots. Therefore, theoretically if all primary slots are expanded, an MSX can have 16 slots.
 
