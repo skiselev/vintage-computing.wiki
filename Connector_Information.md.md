@@ -28,5 +28,6 @@ Red	|P9.6	|+5 V
 
 ### Power Supply Connector
 
-* Cable side / power supply side: Housing - AMP / TE [171822-4](https://www.mouser.com/ProductDetail/571-1718224), contacts - AMP / TE [170262](https://www.mouser.com/ProductDetail/571-170262-2-LP)
+* Cable side / power supply side: Housing - AMP / TE [171822-4](https://www.te.com/usa-en/product-171822-4.html), Mouser [571-1718224](https://www.mouser.com/ProductDetail/571-1718224). Contacts - AMP / TE [170262-2](https://www.te.com/usa-en/product-170262-2.html), Mouser [571-170262-2-LP](https://www.mouser.com/ProductDetail/571-170262-2-LP). Note: 170262 has several packages: reel/cut tape, bulk/loose pieces
 * Wire gauge: 20AWG
+* Floppy drive side: AMP / TE [171826-4](https://www.te.com/usa-en/product-171826-4.html), Mouser [[571-1718264](https://www.mouser.com/ProductDetail/571-1718264)](https://www.mouser.com/ProductDetail/571-1718264)
