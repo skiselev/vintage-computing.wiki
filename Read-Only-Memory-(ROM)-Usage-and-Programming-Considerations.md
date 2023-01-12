@@ -48,7 +48,7 @@ With some effort Flash ROMs and EEPROMs can be programmed in-system. This assume
 * Software that can program respective devices exists. It is not that difficult to write, and some projects might already come with it. Devices' datasheets typically include the description of the programming algorithm
 
 ## Use an Arduino
-It is possible to wire a the ROM device to an Arduino or similar microcontroller based board, and write software that would program the ROM device. Some folks used Arduino Mega, that has a large number of GPIOs, for example this [Simple EEPROM Programmer](http://danceswithferrets.org/geekblog/?page_id=903) project. Others used Arduino Nano or Arduino Uno with 74HC595 shift registers or 74LS374 latches that are used to store the ROM address, such as [Arduino Uno flash ROM programmer](https://www.kernelcrash.com/blog/arduino-uno-flash-rom-programmer/), which is based on [MEEPROMMER](https://github.com/mkeller0815/MEEPROMMER) project
+It is possible to wire a  ROM device to an Arduino or similar microcontroller based board, and write software that would program the ROM device. Some folks used Arduino Mega, that has a large number of GPIOs, for example this [Simple EEPROM Programmer](http://danceswithferrets.org/geekblog/?page_id=903) project. Others used Arduino Nano or Arduino Uno with 74HC595 shift registers or 74LS374 latches that are used to store the ROM address, such as [Arduino Uno flash ROM programmer](https://www.kernelcrash.com/blog/arduino-uno-flash-rom-programmer/), which is based on [MEEPROMMER](https://github.com/mkeller0815/MEEPROMMER) project
 
 # Conclusions
 * Current hobbyist projects use a variety of UV EPROM, EEPROM, and Flash ROM devices
