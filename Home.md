@@ -1,4 +1,4 @@
-# Welcome to the vintage-computing wiki!
+# Welcome to the Vintage Computing Wiki!
 
 * [Connector Information](Connector-Information)
 * [DOS DEBUG](DOS-DEBUG)
