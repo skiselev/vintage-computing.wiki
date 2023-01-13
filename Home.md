@@ -1,6 +1,6 @@
 # Welcome to the vintage-computing wiki!
 
-* [Connector Information](Connector_Information)
-* [DOS DEBUG](DOS_DEBUG)
+* [Connector Information](Connector-Information)
+* [DOS DEBUG](DOS-DEBUG)
 * [MSX Related Topics](MSX)
-* [Read Only Memory (ROM) Usage and Programming Considerations](Read_Only_Memory_(ROM)_Usage_and_Programming_Considerations)
+* [Read Only Memory (ROM) Usage and Programming Considerations](Read-Only-Memory-(ROM)-Usage-and-Programming-Considerations)
