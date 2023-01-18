@@ -10,6 +10,10 @@ Intel 8086/8088 CPUs use segment and offset to calculate memory addresses. There
 
 Intel 8086 and 8086 processors with "Intel '78" copyright, and with manufacturing date in 1981 or older exhibit the issue described above. If an interrupt occurs in between loading **SS** and **SP**, it will result in CPU using invalid location for the stack during the interrupt processing.
 
+<img src="https://github.com/skiselev/vintage-computing/blob/main/images/8088/Intel_8088_1978.jpg" alt="Buggy Intel 8088 CPUs" height="400">
+
+*Photo: A couple of buggy Intel 8088 CPUs*
+
 #### Workaround
 
 * Disable interrupts before loading new segment address
@@ -19,9 +23,17 @@ Intel 8086 and 8086 processors with "Intel '78" copyright, and with manufacturin
 
 The **MOV CS,r/m16** and **POP CS** bug was fixed in later 8088 CPUs. These CPUs disable interrupts for one instruction following the **MOV sreg,r/m16** or **POP sreg**. Intel CPUs without bug will normally have "Intel '78 '81" or "Intel '78 '83" copyright. It does not occur in NMOS 8086/8088 CPUs manufactured by other companies. The bug also does not occur in the CMOS versions - 80C88 and 80C86
 
+<img src="https://github.com/skiselev/vintage-computing/blob/main/images/8088/Intel_8088_1981-1983.jpg" alt="Intel 8088 CPUs without POP CS bug" height="400">
+
+*Photo: Intel 8088 CPU made in 1983, 1984, and 1987 do not have MOV CS,r/m16 and POP CS bug*
+
 ### 80C88 and 80C86
 
 There are (at least) two versions of 80C88 processors: OKI 80C88 and Harris 80C88.
+
+<img src="https://github.com/skiselev/vintage-computing/blob/main/images/8088/Intel_80C88.jpg" alt="Intel 80C88 CPUs" height="400">
+
+*Photo: Top: OKI-made Intel P80C88A-2 CPU; Bottom: Harris-designed, Intel made Intel P80C88AL CPU*
 
 It is interesting that Harris-designed 80C88 CPUs in addition to disabling interrupts following **POP sreg** also disable interrupts following **PUSH sreg** instructions. It is not clear why they do that, but perhaps it is the bug was over-fixed, or it was easier to disable interrupts for all stack instructions that involve segment registers.
 
@@ -53,6 +65,10 @@ The documented opcode for **AAD** instruction is **0xD5 0x0A**, and it performs 
 This difference in behavior can be used to distinguish between 8086/8088 and NEC V20/V30 CPUs
 
 Interestingly enough, **AAM**, another similar instruction that has an implicit argument (opcode **0xD4 0x0A**), does use the argument on both 8086/8088 and NEC V20/V30 CPUs
+
+<img src="https://github.com/skiselev/vintage-computing/blob/main/images/8088/NEC_V20.jpg" alt="NEC V20 CPUs" height="400">
+
+*Photo: NEC V20 CPUs, it is likely that the bottom one is relabeled, 1998 date code likely is too new for a V20*
 
 ## REP flag and MUL/DIV instructions
 
