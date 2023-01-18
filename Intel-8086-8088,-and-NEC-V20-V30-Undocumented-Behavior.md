@@ -23,11 +23,11 @@ The bug was fixed by disabling the interrupts for one instruction following the 
 
 There are (at least) two versions of 80C88 processors: OKI 80C88 and Harris 80C88.
 
+It is interesting that Harris-designed 80C88 CPUs also disable interrupts following PUSH sreg instructions. It is not clear why they do that, but perhaps it is the bug was over-fixed, or it was easier to disable interrupts for all stack instructions that involve segment registers.
 
 It appears that early Intel 80C88 have been manufactured by OKI, these processors normally have "JAPAN" written on them (as far as I know, Intel never had manufacturing facilities in Japan) and the DIP package looks identical to that of OKI 80C88, while newer Intel 80C88 have been manufactured by Intel using Harris design.
 
-The Harris design was manufactured by Harris Semiconductor and Matra Harris Semiconductors SA (MHS) - a joint venture of Harris and Matra, a French technology group. In 1999 Harris Semiconductor spun off its semiconductor division as Intersil Corporation, and in 2017 Renesas, a Japanese company, acquired Intersil. As of today (January 2023), it appears that Renesas still manufactures some 80C88 and 80C86 variants.
-
+The Harris design was manufactured by Harris Semiconductor and Matra Harris Semiconductors SA (MHS) - a joint venture of Harris and Matra, a French technology group. In 1999 Harris Semiconductor spun off its semiconductor division as Intersil Corporation, and in 2017 Renesas, a Japanese company, acquired Intersil. As of today (January 2023), it appears that Renesas still manufactures some [80C88](https://www.renesas.com/us/en/products/space-harsh-environment/mil-std-883-products/mil-std-883-microprocessors-and-peripherals/80c88-cmos-8-bit16-bit-microprocessor) and [80C86](https://www.renesas.com/us/en/products/space-harsh-environment/mil-std-883-products/mil-std-883-microprocessors-and-peripherals/80c86-cmos-16-bit-microprocessor) variants.
 
 ### Detection:
 
