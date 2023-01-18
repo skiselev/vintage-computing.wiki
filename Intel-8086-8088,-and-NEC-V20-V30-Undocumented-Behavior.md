@@ -68,4 +68,6 @@ Note that NEC V20/V30 and later Intel (80186+) CPUs correctly resume the string 
 
 ## POP CS and MOV CS,r/m16
 
-POP CS (opcode 0x0F) and MOV CS,r/m16 (opcode 0x8E {mod 001 r/m}) are executed correctly by all 8086/8088, 80C86/80C88, and NEC V20/V30 CPUs. And correctly means that they actually modify the CS register, which results in a jump. Newer CPUs (80186+) generate invalid opcode exception (exception 6), or use 0x0F as a prefix for new instructions
+POP CS (opcode 0x0F) and MOV CS,r/m16 (opcode 0x8E {mod 001 r/m}) are executed correctly by all 8086/8088, 80C86/80C88, and NEC V20/V30 CPUs. And correctly means that they actually modify the CS register, which results in a jump. Newer CPUs (80186+) generate invalid opcode exception (exception 6), or use 0x0F as a prefix for new instructions.
+
+Harald Feldmann's [86BUGS](https://feldmann.home.xs4all.nl/86bugs.htm) list, incorrectly states that CMOS 80C86/80C88 CPUs ignore these instructions, but that is not the case.
