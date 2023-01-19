@@ -4,7 +4,7 @@
 
 ### Background
 
-Intel 8086/8088 CPUs use segment and offset to calculate memory addresses. Therefore it takes two instructions to set the address: one instruction to load the segment register and another instruction to load the offset. When loading the stack address, this might result in a race condition if an interrupt occurs between loading SS and SP registers. In this case SS would be already set to the new value, while SP would still point to the old location. While processing the interrupt, the processor will save the return address and flags at that invalid location, potentially overwriting data or code
+Intel 8086/8088 CPUs use segment and offset to calculate memory addresses. Therefore it takes two instructions to set the address: one instruction to load the segment register and another instruction to load the offset. When loading the stack address, this might result in a race condition if an interrupt occurs between loading SS and SP registers. In this case SS would be already set to the new value, while SP would still point to the old location. When processing the interrupt, the processor will save the return address and flags at that invalid location, potentially overwriting data or code
 
 ### Early Intel 8086/8088 CPUs
 
