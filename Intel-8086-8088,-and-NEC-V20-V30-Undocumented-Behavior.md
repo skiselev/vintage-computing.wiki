@@ -60,7 +60,7 @@ The detection algorithm is based on the fact that newer (not buggy) processors d
 
 The documented opcode for **AAD** instruction is **0xD5 0x0A**, and it performs the **AL = AL * 0x0A + AH; AH = 0** operation. Note that value 0x0A in the opcode, used as a factor in the calculation. There is a behavior difference between 8086/8088 and NEC V20/V30 CPUs here:
 * 8086/8088 CPUs use the value following the **0xD5** opcode as an argument. That is the instruction becomes **0xD5 imm8**, and the calculation performed is **AL = AL * imm8 + AH; AH = 0**
-* NEC V20/V30 CPUs, always use the factor of 0x0A in the calculation, regardless of the value after **0xD5** opcode
+* NEC V20/V30 CPUs always use the factor of 0x0A in the calculation, regardless of the value after **0xD5** opcode
 
 This difference in behavior can be used to distinguish between 8086/8088 and NEC V20/V30 CPUs
 
