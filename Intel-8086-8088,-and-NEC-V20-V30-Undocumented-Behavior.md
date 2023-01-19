@@ -21,7 +21,7 @@ Intel 8086 and 8086 processors with "Intel '78" copyright, and with manufacturin
 
 ### Later Intel CPUs and CPUs of other manufacturers
 
-The **MOV CS,r/m16** and **POP CS** bug was fixed in later 8088 CPUs. These CPUs disable interrupts for one instruction following the **MOV sreg,r/m16** or **POP sreg**. Intel CPUs without bug will normally have "Intel '78 '81" or "Intel '78 '83" copyright. It does not occur in NMOS 8086/8088 CPUs manufactured by other companies. The bug also does not occur in the CMOS versions - 80C88 and 80C86. Ken Shirriff wrote an interesting article [A bug fix in the 8086 microprocessor, revealed in the die's silicon](https://www.righto.com/2022/11/a-bug-fix-in-8086-microprocessor.html), about fixing this in the silicon
+The **MOV CS,r/m16** and **POP CS** bug was fixed in later 8088 CPUs. These CPUs disable interrupts for one instruction following the **MOV sreg,r/m16** or **POP sreg**. Intel CPUs without bug will normally have "Intel '78 '81" or "Intel '78 '83" copyright. It does not occur in NMOS 8086/8088 CPUs manufactured by other companies. The bug also does not occur in the CMOS versions - 80C88 and 80C86. Ken Shirriff wrote an interesting article [A bug fix in the 8086 microprocessor, revealed in the die's silicon](https://www.righto.com/2022/11/a-bug-fix-in-8086-microprocessor.html), about fixing this bug in the silicon
 
 <img src="https://github.com/skiselev/vintage-computing/blob/main/images/8088/Intel_8088_1981-1983.jpg" alt="Intel 8088 CPUs without POP CS bug" height="400">
 
