@@ -68,7 +68,7 @@ Interestingly enough, **AAM**, another similar instruction that has an implicit 
 
 <img src="https://github.com/skiselev/vintage-computing/blob/main/images/8088/NEC_V20.jpg" alt="NEC V20 CPUs" height="400">
 
-*Photo: NEC V20 CPUs, it is likely that the bottom one is relabeled, 1998 date code likely is too new for a V20*
+*Photo: NEC V20 CPUs, it is likely that the bottom one is relabeled, 1998 date code seems to be too new for a V20*
 
 ## REP flag and MUL/DIV instructions
 
