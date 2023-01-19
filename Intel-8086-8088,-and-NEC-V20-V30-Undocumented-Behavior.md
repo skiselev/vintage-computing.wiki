@@ -93,6 +93,15 @@ Note that NEC V20/V30 and later Intel (80186+) CPUs correctly resume the string 
 
 Harald Feldmann's [86BUGS](https://feldmann.home.xs4all.nl/86bugs.htm) list incorrectly states that CMOS 80C86/80C88 CPUs ignore these instructions, but that is not the case.
 
+## SALC Instruction
+
+SALC instruction (opcode 0xD6) always existed in Intel x86 CPUs, but never was documented. The function of this instruction is to extend the carry flag **CF** to **AL** register. That is:
+
+* if CF == 1 then AL = 0xFF
+* else AL == 0x00
+
+NEC V20/V30 CPUs do not implement this instruction. Instead, opcode 0xD6 is an alias for the XLAT instruction (opcode 0xD7)
+
 ## References
 
 * [8086 microcode disassembled](https://www.reenigne.org/blog/8086-microcode-disassembled/), Andrew Jenner, 2020, Reenigne blog
