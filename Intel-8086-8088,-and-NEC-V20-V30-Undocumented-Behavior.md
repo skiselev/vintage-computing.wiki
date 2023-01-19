@@ -95,8 +95,8 @@ Harald Feldmann's [86BUGS](https://feldmann.home.xs4all.nl/86bugs.htm) list inco
 
 ## References
 
-* [Reenigne blog](https://www.reenigne.org/blog/8086-microcode-disassembled/)
-* [A bug fix in the 8086 microprocessor, revealed in the die's silicon](https://www.righto.com/2022/11/a-bug-fix-in-8086-microprocessor.html), Ken Shirriff
-* [Undocumented 8086 Opcodes](http://www.os2museum.com/wp/undocumented-8086-opcodes/),Michal Necasek, OS/2 Museum
-* [86BUGS](https://feldmann.home.xs4all.nl/86bugs.htm), Harald Feldmann. There is an unzipped version [here](http://textfiles.com/programming/86bugs.lst)
-* [Undocumented Instructions on Intel 8088 and NEC V20](https://forum.vcfed.org/index.php?threads/undocumented-instructions-on-intel-8088-and-nec-v20.36551/), Sergey Kiselev and others. My older post on VCFed.org forum (todo, copy findings here)
+* [8086 microcode disassembled](https://www.reenigne.org/blog/8086-microcode-disassembled/), Andrew Jenner, 2020, Reenigne blog
+* [A bug fix in the 8086 microprocessor, revealed in the die's silicon](https://www.righto.com/2022/11/a-bug-fix-in-8086-microprocessor.html), Ken Shirriff, 2022, Ken Shirriff's blog
+* [Undocumented 8086 Opcodes](http://www.os2museum.com/wp/undocumented-8086-opcodes/),Michal Necasek, 2012, OS/2 Museum
+* [86BUGS](https://feldmann.home.xs4all.nl/86bugs.htm), Harald Feldmann, 1994. There is an unzipped version [here](http://textfiles.com/programming/86bugs.lst)
+* [Undocumented Instructions on Intel 8088 and NEC V20](https://forum.vcfed.org/index.php?threads/undocumented-instructions-on-intel-8088-and-nec-v20.36551/), Sergey Kiselev and others, 2013. My older post on VCFed.org forum (todo, copy findings here)
