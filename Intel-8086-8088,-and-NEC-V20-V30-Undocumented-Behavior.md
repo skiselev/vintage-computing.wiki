@@ -102,6 +102,17 @@ SALC instruction (opcode 0xD6) always existed in Intel x86 CPUs, but never was d
 
 NEC V20/V30 CPUs do not implement this instruction. Instead, opcode 0xD6 is an alias for the XLAT instruction (opcode 0xD7)
 
+## 2-byte PUSH and POP Instructions
+
+Intel 8086/8088 instruction set includes two encodings for **PUSH reg** and **POP reg** instructions:
+
+1. A single byte encoding: **PUSH reg** with opcodes **0x70** to **0x77** and **POP reg** with opcodes **0x78** to **0x7F**
+2. A two bytes encoding: **PUSH reg** with opcodes **0xFF 0xF0** to **0xFF 0xF7** and **POP reg** with opcodes **0x8F 0xC0** to **0x8F 0xC7**
+
+The first encoding, is there likely to minimize the code size by using only one byte for frequently used instructions. The second encoding is likely a side effect of having more generic **PUSH r/m16** and **POP r/m16** versions of the instructions.
+
+It is interesting that while NEC V20/V30 CPUs do implement the two-byte version of **PUSH reg** instructions, they **do not** implement the two-byte version of **POP reg** instructions
+
 ## References
 
 * [8086 microcode disassembled](https://www.reenigne.org/blog/8086-microcode-disassembled/), Andrew Jenner, 2020, Reenigne blog
@@ -109,3 +120,4 @@ NEC V20/V30 CPUs do not implement this instruction. Instead, opcode 0xD6 is an a
 * [Undocumented 8086 Opcodes](http://www.os2museum.com/wp/undocumented-8086-opcodes/),Michal Necasek, 2012, OS/2 Museum
 * [86BUGS](https://feldmann.home.xs4all.nl/86bugs.htm), Harald Feldmann, 1994. There is an unzipped version [here](http://textfiles.com/programming/86bugs.lst)
 * [Undocumented Instructions on Intel 8088 and NEC V20](https://forum.vcfed.org/index.php?threads/undocumented-instructions-on-intel-8088-and-nec-v20.36551/), Sergey Kiselev and others, 2013. My older post on VCFed.org forum (todo, copy findings here)
+* [NEC V20/V30 Bug](http://www.textfiles.com/hamradio/v20_bug.txt)
