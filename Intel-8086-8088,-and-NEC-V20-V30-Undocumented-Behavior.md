@@ -39,7 +39,7 @@ The Harris design was manufactured by Harris Semiconductor and Matra Harris Semi
 
 <img src="https://github.com/skiselev/vintage-computing/blob/main/images/8088/Intel_80C88.jpg" alt="Intel 80C88 CPUs" height="400">
 
-*Photo: Top: OKI-made Intel P80C88A-2 CPU; Bottom: Harris-designed, Intel made Intel P80C88AL CPU*
+*Photo: Top: OKI-made Intel P80C88A-2 CPU; Bottom: Harris-designed, Intel P80C88AL CPU*
 
 ### Detection:
 
