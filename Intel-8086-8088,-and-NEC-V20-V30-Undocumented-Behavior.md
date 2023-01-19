@@ -76,7 +76,7 @@ This quirk is documented in the [Reenigne blog](https://www.reenigne.org/blog/80
 This results in an interesting behavior, where using a **REP** or **REPNE** prefix prior to a **MUL**, **IMUL**, or **DIV** instruction will result in the output being negated.
 I've tested this behavior on a variety of 8088 CPUs, and they all exhibit this behavior, including CMOS 80C88 CPUs. It is interesting that NEC V20 does not exhibit his behavior, so it might be used as another way to distinguish between 8086/8088 and NEC V20/V30 CPUs
 
-## REP prefix, segment override prefix, and interrupts
+## REP Prefix, Segment Override Prefix, and Interrupts
 
 In some documentation, it stated that there is a difference in behavior between 8086/8088 and 80C86/80C88 when an interrupt occurs while executing a string instruction with both **REP** and segment override prefixes. It is claimed that following the return from the interrupt, 80C88/80C86 will resume the string instruction, while 8086/8088 won't. My testing shows that both CPU types do not resume string instructions after an interrupt. It is likely a bug (or a corner case).
 
