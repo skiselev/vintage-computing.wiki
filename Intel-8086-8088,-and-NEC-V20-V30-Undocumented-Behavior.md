@@ -72,7 +72,7 @@ Interestingly enough, **AAM**, another similar instruction that has an implicit 
 
 ## REP flag and MUL/DIV instructions
 
-This quirk is documented in the [Reenigne blog](https://www.reenigne.org/blog/8086-microcode-disassembled/). It appears that 8086/8088 CPUs use the same one-bit flag (let's call it **REP** flag) to indicate that the instruction has a **REP**/**REPNE** prefix, and to indicate that the product of the multiplication (for **MUL**/**IMUL** instructions) or the quotient of the division (for **IDIV** instruction) should be negated, e.g., when only one of the inputs is negative.
+This quirk is documented in the [Reenigne blog](https://www.reenigne.org/blog/8086-microcode-disassembled/). It appears that 8086/8088 CPUs use the same internal one-bit flag (the **F1** flag) to indicate that the instruction has a **REP**/**REPNE** prefix, and to indicate that the product of the multiplication (for **MUL**/**IMUL** instructions) or the quotient of the division (for **IDIV** instruction) should be negated, e.g., when only one of the inputs is negative.
 This results in an interesting behavior, where using a **REP** or **REPNE** prefix prior to a **MUL**, **IMUL**, or **DIV** instruction will result in the output being negated.
 I've tested this behavior on a variety of 8088 CPUs, and they all exhibit this behavior, including CMOS 80C88 CPUs. It is interesting that NEC V20 does not exhibit his behavior, so it might be used as another way to distinguish between 8086/8088 and NEC V20/V30 CPUs
 
