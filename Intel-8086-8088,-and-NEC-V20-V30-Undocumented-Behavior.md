@@ -113,6 +113,14 @@ The first encoding, is there likely to minimize the code size by using only one 
 
 It is interesting that while NEC V20/V30 CPUs do implement the two-byte version of **PUSH reg** instructions, they **do not** implement the two-byte version of **POP reg** instructions
 
+## Soviet KM1810VM88/KR1810VM88
+
+My tests show that Soviet KM1810VM88 and KR1810VM88 CPUs behave exactly the same as Intel 8088 '78 '81 (without POP CS bug).
+
+<img src="https://github.com/skiselev/vintage-computing/blob/main/images/8088/Soviet-KM1810VM88-KR1810VM88.jpg" alt="Soviet KM1810VM88 and KR1810VM88 CPUs" height="400">
+
+*Photo: Top and middle: Soviet KM1810VM88 CPUs (ceramic package), bottom: Soviet KR1810VM88 CPU (plastic package)*
+
 ## References
 
 * [8086 microcode disassembled](https://www.reenigne.org/blog/8086-microcode-disassembled/), Andrew Jenner, 2020, Reenigne blog
