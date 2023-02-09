@@ -38,9 +38,7 @@
 
 ### Run the code (**g**o)
 
-**g[=<start_address>] [end_address]** command runs the code. It has two optional parameters:
-* <start_address> - specifies the address to start running from
-* <end_address> - specifies the address to stop running. DEBUG will place a temporary breakpoint there
+**g[=<start_address>] [end_address]** command runs the code. It has two optional parameters: <start_address> - specifies the address to start running from; <end_address> - specifies the address to stop running. DEBUG will place a temporary breakpoint there
 
     -g=100 120
 
